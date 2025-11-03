@@ -23,6 +23,11 @@ openssl genpkey -algorthm RSA out private_key.pem -aes256
 ```
 <img width="1883" height="215" alt="image" src="https://github.com/user-attachments/assets/d528085b-154a-4c0d-b410-d065451b8cc0" />
 
+<img width="1891" height="235" alt="image" src="https://github.com/user-attachments/assets/a8a7febb-11bc-483a-b70d-b71562eb31fc" />
+
+**Private Key**
+<img width="586" height="526" alt="image" src="https://github.com/user-attachments/assets/79ddc4a6-d269-474f-b131-c59af048c327" />
+
 You will be prompted to set a passphrase for extra security
 
 # Step 2: Extract The Public Key
