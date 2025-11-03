@@ -1,4 +1,4 @@
-# Secure-Communication-System
+# Secure-Communication-System-with-Encryption
 
 # This project demonstrates how encryption and decryption can be used to secure digital communication between users.
 # It highlights the importance of cryptography in protecting sensitive data from unauthorized access, interception, or leaks.
@@ -35,7 +35,7 @@ Now you have
 *private_key.pem
 *public_key.pem
 
-Step 3: encrypt a file using the public key 
+# Step 3: encrypt a file using the public key 
 ```
 openssl pkeyutl -encrypt -pubin  -inkey public_key.pem -in secret.txt -out secret.enc
 ```
